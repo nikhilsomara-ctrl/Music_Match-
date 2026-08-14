@@ -1,0 +1,5 @@
+**/__pycache__
+**/migrations
+*.wav
+test.ipynb
+foo*
